@@ -28,7 +28,7 @@ jobs:
           persist-credentials: false
       - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
         with:
-          node-version: "20"
+          node-version: "24"
       # The package is dependency-free (the QR encoder is vendored), but a
       # committed package-lock.json pins that empty tree, so `npm ci` installs
       # exactly the lockfile and fails if package.json and the lock drift.
